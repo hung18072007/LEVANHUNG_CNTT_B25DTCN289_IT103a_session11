@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.header{
+    background-color: #C0392B;
+    display: flex;
+    justify-content: space-around;
+}
+.nav-link{
+    width: 276.20001220703125px;
+    height: 20px;
+    opacity: 1;
+    gap: 30px;
+}
+.link{
+    text-decoration: none;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16.3px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    gap: 30px;
+    padding: 10px;
+    color: #FFFFFF;
+}
+.note{
+    display: flex;
+    justify-content: center;
+    margin: 60px 460px;
+    width: 1000px;
+height: 369.3800048828125px;
+opacity: 1;
+
+}
+.noidung{
+    border: 0px solid;
+}
+.noidung h3{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 37.7px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+padding: 107px 40px 0 0;
+}
+.noidung p{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 15.4px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+.img{
+    overflow: hidden;
+    background-color: #FFFFFF;
+    box-shadow: 0px 10px 30px 0px #0000001A;
+    margin: 20px;
+    width: 320px;
+    height: 446.1099853515625px;
+    opacity: 1;
+    border-radius: 20px;
+}
+.img img{
+    object-fit: cover;
+}
+.nolidung2{
+}
+.list{
+    display: flex;
+    justify-content: center;
+}
+}
+.thucdon{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+color: #C0392B;
+.img{
+    width: 300px;
+height: 280px;
+border-radius: 8px;
+border-width: 1px;
+}
+.footer{
+    background-color: #2C2C2C;
+}
+.footer p{
+    font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 15.1px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+}
